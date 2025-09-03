@@ -1,0 +1,154 @@
+.App {
+  text-align: left;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+/* 登录页面样式 */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.login-box {
+  width: 400px;
+  padding: 40px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1890ff;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.login-form .ant-form-item {
+  margin-bottom: 24px;
+}
+
+.login-button {
+  width: 100%;
+  height: 40px;
+}
+
+/* 仪表板样式 */
+.dashboard-container {
+  padding: 12px;
+}
+
+.dashboard-card {
+  margin-bottom: 4px;
+}
+
+.dashboard-card .ant-statistic-title {
+  font-size: 11px;
+  margin-bottom: 2px;
+  line-height: 1.2;
+}
+
+.dashboard-card .ant-statistic-content {
+  font-size: 16px;
+  line-height: 1.1;
+}
+
+.dashboard-card .ant-card-body {
+  padding: 8px !important;
+}
+
+/* 紧凑汇总区域样式 */
+.compact-summary {
+  background: #f8f9fa;
+  padding: 8px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.status-indicator {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.status-online {
+  background-color: #52c41a;
+}
+
+.status-offline {
+  background-color: #ff4d4f;
+}
+
+/* 日历热力图样式 */
+.heatmap-container {
+  padding: 16px;
+}
+
+.heatmap-container .react-calendar-heatmap {
+  height: 180px;
+}
+
+.heatmap-container .react-calendar-heatmap text {
+  font-size: 10px;
+  fill: #aaa;
+}
+
+.heatmap-container .react-calendar-heatmap .react-calendar-heatmap-small-text {
+  font-size: 8px;
+}
+
+.heatmap-container .react-calendar-heatmap rect:hover {
+  stroke: #555;
+  stroke-width: 1px;
+}
+
+.heatmap-container .react-calendar-heatmap .color-empty {
+  fill: #ebedf0;
+}
+
+.heatmap-container .react-calendar-heatmap .color-red-1 {
+  fill: #ffebe9;
+}
+
+.heatmap-container .react-calendar-heatmap .color-red-2 {
+  fill: #ffc1bc;
+}
+
+.heatmap-container .react-calendar-heatmap .color-red-3 {
+  fill: #ff7b72;
+}
+
+.heatmap-container .react-calendar-heatmap .color-red-4 {
+  fill: #f85149;
+}
+
+.heatmap-container .react-calendar-heatmap .color-green-1 {
+  fill: #d1f7d1;
+}
+
+.heatmap-container .react-calendar-heatmap .color-green-2 {
+  fill: #acf2bd;
+}
+
+.heatmap-container .react-calendar-heatmap .color-green-3 {
+  fill: #6fdc8c;
+}
+
+.heatmap-container .react-calendar-heatmap .color-green-4 {
+  fill: #00a36c;
+}

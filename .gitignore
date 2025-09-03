@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+backend/venv/
+backend/env/
+
+# Build outputs
+frontend/build/
+frontend/dist/
+*.pyc
+__pycache__/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+.temp/
+nul
+
+# Package manager
+package-lock.json
+yarn.lock

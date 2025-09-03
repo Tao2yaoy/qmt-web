@@ -1,0 +1,83 @@
+# QMT-Web Backend Dependencies
+# Based on Python 3.9+
+
+# ============================================================================
+# Web Framework and Server
+# ============================================================================
+fastapi==0.104.1                    # Modern high-performance web framework
+uvicorn[standard]==0.24.0            # ASGI server
+gunicorn==21.2.0                     # WSGI server for production
+starlette==0.27.0                    # ASGI framework base
+
+# ============================================================================
+# Authentication and Security
+# ============================================================================
+python-jose[cryptography]==3.3.0     # JWT token handling
+passlib[bcrypt]==1.7.4               # Password hashing
+python-multipart==0.0.6              # Form data processing
+
+# ============================================================================
+# Database and ORM
+# ============================================================================
+sqlalchemy==2.0.23                  # SQL toolkit and ORM
+aiosqlite==0.19.0                    # SQLite async driver
+
+# ============================================================================
+# Data Processing and Scientific Computing
+# ============================================================================
+pandas==2.1.3                       # Data analysis library
+numpy==1.25.2                       # Numerical computing
+python-dateutil==2.8.2              # Date and time processing
+
+# ============================================================================
+# HTTP Client and API
+# ============================================================================
+httpx==0.25.2                       # Async HTTP client
+requests==2.31.0                    # HTTP library
+
+# ============================================================================
+# Data Validation and Serialization
+# ============================================================================
+pydantic==2.5.0                     # Data validation
+pydantic-settings==2.0.3            # Settings management
+
+# ============================================================================
+# Configuration and Environment
+# ============================================================================
+python-dotenv==1.0.0                # Environment variables loading
+
+# ============================================================================
+# Logging and Monitoring
+# ============================================================================
+structlog==23.2.0                   # Structured logging
+psutil==5.9.6                       # System monitoring
+
+# ============================================================================
+# Development and Debug Tools
+# ============================================================================
+pytest==7.4.3                       # Testing framework
+pytest-asyncio==0.21.1              # Async testing support
+pytest-cov==4.1.0                   # Test coverage
+
+# Code formatting and linting
+black==23.11.0                      # Code formatter
+isort==5.12.0                       # Import sorting  
+flake8==6.1.0                       # Code linting
+mypy==1.7.1                         # Type checking
+
+# ============================================================================
+# Production Tools
+# ============================================================================
+sentry-sdk[fastapi]==1.38.0         # Error monitoring (optional)
+
+# ============================================================================
+# Cache (Optional)
+# ============================================================================
+redis==5.0.1                        # Redis client (optional)
+
+# ============================================================================
+# Other Tools
+# ============================================================================
+click==8.1.7                        # Command line tools
+rich==13.7.0                        # Rich text console output
+typer==0.9.0                        # Modern CLI tool
